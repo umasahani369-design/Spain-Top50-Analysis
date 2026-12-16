@@ -25,12 +25,12 @@ st.write("An interactive analysis dashboard of Spain Top 50 songs.")
 @st.cache_data
 def load_data():
 
-    file_path = Path("data/Atlantic_Spain.csv")
+    file_path = Path("Atlantic_Spain.csv")
 
     if not file_path.exists():
         return None
 
-    data = pd.read_csv(file_path)
+    data = pd.read_csv("Atlantic_Spain.csv")
 
     data["date"] = pd.to_datetime(
         data["date"],
