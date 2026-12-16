@@ -1,0 +1,3 @@
+is_explicit,total_songs,average_observed_days,average_peak_position,average_popularity,content_type
+False,329,49.64741641337386,22.21580547112462,71.14738311308567,Non-Explicit
+True,254,44.94881889763779,21.53543307086614,69.46485130659245,Explicit
